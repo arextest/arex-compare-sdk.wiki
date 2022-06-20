@@ -72,7 +72,7 @@ mvn install
         sdk.getGlobalOptions()
                 .putNameToLower(true)
                 .putNullEqualsEmpty(true)
-                .putPluginJarUrl("./lib/arex-compare-sdk-plugin-0.0.1-jar-with-dependencies.jar");;
+                .putPluginJarUrl("./lib/arex-compare-sdk-plugin-0.1.0-jar-with-dependencies.jar");;
 
         String str1 = "{\"addressId\":\"123\",\"name\":null," + "\"family\":[{\"id\":1,\"member\":{\"mother\":\"B\",\"father\":\"A\",\"brother\":\"F\",\"sister\":\"D\"},\"stuNum\":{\"total\":\"1\"},\"salaryList\":[\"1\",\"2\"]}," +
                 "{\"id\":2,\"member\":{\"mother\":\"A\",\"father\":\"F\",\"brother\":\"C\",\"sister\":\"E\"},\"stuNum\":{\"total\":\"2\"},\"salaryList\":[\"1\",\"2\"]}]," +
@@ -115,8 +115,8 @@ mvn install
 
     The url address of the plug-in jar which is specified by the interface. It supports: 
 
-    - http/https :https://raw.githubusercontent.com/arextest/arex-compare-sdk/main/src/main/resources/lib/arex-compare-sdk-plugin-0.0.1-jar-with-dependencies.jar
-    - relative/absolute path: ./lib/arex-compare-sdk-plugin-0.0.1-jar-with-dependencies.jar
+    - http/https :https://raw.githubusercontent.com/arextest/arex-compare-sdk/main/src/main/resources/lib/arex-compare-sdk-plugin-0.1.0-jar-with-dependencies.jar
+    - relative/absolute path: ./lib/arex-compare-sdk-plugin-0.1.0-jar-with-dependencies.jar
 
 - **CompareOptions**
 
