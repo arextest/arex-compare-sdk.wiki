@@ -146,7 +146,7 @@ Arex-compare-sdk  loads the plug-in jar through SPI
 - **interface**
 
   ```java
-  package io.arex.diff.service;
+  package com.arextest.diff.service;
   
   public interface DecoAlias{
       // if not empty, decompressConfig.key need to use alias
